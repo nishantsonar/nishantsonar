@@ -1,7 +1,7 @@
 # 💫 About Me:
 ### 👨‍💻 Hi there! I'm **Nishant Sonar**  
 
-I’m a **Java Full Stack Engineer** with **3 years of experience** in designing and building **scalable, high-performance web applications**. My expertise spans **Spring Boot**, **ReactJS**, and **PostgreSQL**, with deep focus on **microservices architecture**, **API design**, and **system integration**.
+I’m a **Java Full Stack Engineer** with **4+ years of experience** in designing and building **scalable, high-performance web applications**. My expertise spans **Spring Boot**, **ReactJS**, and **PostgreSQL**, with a deep focus on **microservices architecture**, **API design**, and **system integration**.
 
 I’m passionate about solving complex problems through clean architecture and automation. Currently, I’m developing:
 - A **Job Search Aggregator** using *Spring Boot + ReactJS + PostgreSQL* that consolidates job listings from multiple sources into a single intelligent search interface.  
